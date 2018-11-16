@@ -17,7 +17,7 @@ I like how LTM has come to the same design choices (dithered, grayscale images; 
 In the context of this project, a web run on machines dependent on the weather, or some other decidedly _non-techie_ thing, is a path I mean to explore.
 
 ### 2. Dat Protocol ([link](https://datproject.org/))
-![Rotonde](https://github.com/stockHuman/SpeculativeDesign/blob/documentation/img/journal-rotonde-00.png)
+![Rotonde](https://github.com/stockHuman/SpeculativeDesign/blob/documentation/img/journal-rotonde-00.jpg)
 This is again an exploration of an extant alternative form to the net - in this case sites hosted by many individuals freely giving bandwidth to keep other sites alive.
 
 A project I'm familiar on the decentralized network is that of Devine Lu Linevega's [_Rotonde_](dat://2f21e3c122ef0f2555d3a99497710cd875c7b0383f998a2d37c02c042d598485/). It's a 'webring' of artists and like-minded people (to Devine) functioning akin to Twitter. A neat and somewhat successful experiment with the medium.
