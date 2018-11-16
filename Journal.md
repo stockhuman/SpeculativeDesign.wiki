@@ -1,6 +1,6 @@
-### Alternative forms
+## Alternative forms
 
-#### 1. Low-Tech Magazine ([link](https://solar.lowtechmagazine.com))
+### 1. Low-Tech Magazine ([link](https://solar.lowtechmagazine.com))
 ![Low Tech Magazine](https://github.com/stockHuman/SpeculativeDesign/blob/documentation/img/journal-lowtech-00.png)
 I came across this website by accident - I was exploring the web for lighter website designs after I some concern with the size of my personal homepage. I came across this [7kb WordPress theme](https://sustywp.com/) with the nav on a separate page and no images. This blog talked about the real energy costs of a website, and this led me to the rabbit hole of energy efficient hosting whereupon I stumbled onto Low Tech mag.
 
@@ -16,7 +16,7 @@ I like how LTM has come to the same design choices (dithered, grayscale images; 
 
 In the context of this project, a web run on machines dependent on the weather, or some other decidedly _non-techie_ thing, is a path I mean to explore.
 
-#### 2. Dat Protocol ([link](https://datproject.org/))
+### 2. Dat Protocol ([link](https://datproject.org/))
 ![Rotonde](https://github.com/stockHuman/SpeculativeDesign/blob/documentation/img/journal-rotonde-00.png)
 This is again an exploration of an extant alternative form to the net - in this case sites hosted by many individuals freely giving bandwidth to keep other sites alive.
 
@@ -24,15 +24,15 @@ A project I'm familiar on the decentralized network is that of Devine Lu Lineveg
 
 It's almost unbroken ground here. The platform is so far in it's infancy all one can find are little experiments and personal blogs, with maybe the odd whitepaper from some other crypto currency of the like.
 
-#### 3. "Sneakernet" ([wikipedia](https://en.wikipedia.org/wiki/Sneakernet))
+### 3. "Sneakernet" ([wikipedia](https://en.wikipedia.org/wiki/Sneakernet))
 A close relative of _dead drops_ and the like; the sneakernet is the notion of data transmission via physical transportation of the data to another place - to use your sneakers to walk to the destination.
 
 
-### Play on the Web
+## Play on the Web
 
 
 
-### Directions
+## Directions
 
 ---
 
