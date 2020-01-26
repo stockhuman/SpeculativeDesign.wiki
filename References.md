@@ -14,6 +14,7 @@
   "Demanding that my phone turn on and off the lights started feeling weird to say aloud, which got me to wondering: was I being rude to my smartphone?" Explores the notion that we may condition ourselves into rudeness should we omit thanking assistants that filter out politeness anyway.
 
 ## About play
+- [Anton Chalov's Portfolio](http://chalovak.tv/) This site emulates a TV, TV remote and guide using a paired smartphone. Beyond the amusing aesthetic and technical feat, the site offers playful reference as a novel mechanic to browsing a site.
 
 
 ---
