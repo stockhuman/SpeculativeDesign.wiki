@@ -32,8 +32,39 @@ A close relative of _dead drops_ and the like; the sneakernet is the notion of d
 
 
 
-## Directions
+### Directions
 
 ---
 
-Following our discussion of the above, I've been exploring morality on the web. I feel like this project is a complete honor and gift to be able to do. I'm very glad I can explore the web like this.
+Following our discussion of the above, I've been exploring morality on the web. I feel like this project is a complete honour and gift to be able to do. I'm very glad I can explore the web like this.
+
+
+### New Year; New Concepts.
+Over the break I'd moved into concepting the actual look and UX, all whilst trying to answer _"What is the alternative future web?"_
+I'd narrowed my interactions down to the URL as a talk-to-the-browser input method, and then the notion of religiosity as a pervasive theme. Architecturally, I wanted to explore an artistic and literal representation of the files on the server when this project is to go live, and to that end, I've envisioned a museum -- nay, a _monastery_ -- where one physically (in 3D space) navigates the contents of the server.
+
+Pages and content are presented as rooms in the structure with artifacts within. the user will navigate and look around. Two other elements I wanted to play with were the aforementioned notion of power consumption, and the ability to edit or leave a mark on the site.
+
+I want this alternate web to both contain references to its real, physical nature, and to acknowledge the morality of actions taken within it. The default in the common understanding of the net is general anonymity and zero repercussions. I'd like to image a place that tallies your moral character, and gives guidance to the user.
+
+
+### Building on concepts
+After completing the temporary site (somehow that's not up yet?) I've broken ground on the site that implements the ideas above proper. It was unfortunate to learn that URL communication is unfortunately rather difficult to implement without side effects in certain browsers, though I've found [this library](https://github.com/KidkArolis/location-bar) that may help with that in the future.
+
+![Gatsby integrated index](https://github.com/stockHuman/SpeculativeDesign/blob/documentation/img/index-00.png)
+
+Building on the knowledge gained in the 'temp' site related to React, I've built a foundation that integrates a fully-reactive Three.js environment overtop a Gatsby base. glTF model loading, lights, rendering and all that fancy jazz now work in the same framework.
+
+The index model was built in Blender, and exported with [this](https://github.com/KhronosGroup/glTF-Blender-Exporter) handy exporter. I've built my node setup to work with the native material module so as to not have to load the additional glass/specular addon, though I may if need be.
+
+Having built this base to go on, my next major feature is of course the memory of the site, and the integration or religiosity, which I very much still intend to pursue. I realise at this point it's been a very long time since the inception of this project and even since the last meeting, nevertheless, things are shaping up.
+
+### React-three-Fiber
+
+![Index Temple](https://github.com/stockHuman/SpeculativeDesign/blob/documentation/img/index-02.png)
+
+Finally, progress. I had been stuck on a camera movement bug for the longest time, and I have to blame myself for using a fairly advanced framework for the entire thing. All the same, the performance I am getting out of [react-three-fiber](https://github.com/drcmda/react-three-fiber) (a library that marries React.js with Three.js) is fantastic.
+
+Right now (as of mid August) I'm working on a vertical slice, going from index to hallway to generated art room with the side interface (religiosity meter etc. underway).
+
+![About page](https://github.com/stockHuman/SpeculativeDesign/blob/documentation/img/about-00.png)
