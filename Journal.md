@@ -57,7 +57,7 @@ Building on the knowledge gained in the 'temp' site related to React, I've built
 
 The index model was built in Blender, and exported with [this](https://github.com/KhronosGroup/glTF-Blender-Exporter) handy exporter. I've built my node setup to work with the native material module so as to not have to load the additional glass/specular addon, though I may if need be.
 
-Having built this base to go on, my next major feature is of course the memory of the site, and the integration or religiosity, which I very much still intend to pursue. I realise at this point it's been a very long time since the inception of this project and even since the last meeting, nevertheless, things are shaping up.
+Having built this base to go on, my next major feature is of course the memory of the site, and the integration or religiosity, which I very much still intend to pursue. I realize at this point it's been a very long time since the inception of this project and even since the last meeting, nevertheless, things are shaping up.
 
 ### React-three-Fiber
 
@@ -68,3 +68,9 @@ Finally, progress. I had been stuck on a camera movement bug for the longest tim
 Right now (as of mid August) I'm working on a vertical slice, going from index to hallway to generated art room with the side interface (religiosity meter etc. underway).
 
 ![About page](https://github.com/stockHuman/SpeculativeDesign/blob/documentation/img/about-00.png)
+
+### Both the speculative and the play
+
+As development for features comes to a close in these final weeks, even final days before the self-imposed deadline of February first, I'm grappling once again with never wanting something to be done. I've had to cut quite a few fanciful features do to time or security constraints, and that's been disheartening. The focus on faith, something as I noted was oft unexplored on the web, I moved into the architecture of the space, though that transition has not been entirely satisfying. Guest comments implied additional server validation, and some sort of mitigation against spam, which I was very wary of after old WordPress installations of mine were hacked during development of this site.
+
+Still, I feel the traversal, atmosphere and aesthetic of the meaning of the Speculative Play project was captured with the site, and I got to play with a great degree of interesting technologies and design strategies.
